@@ -1,4 +1,4 @@
-#include "dog.hpp"
+#include "Dog.hpp"
 #include <iostream>
 
 Dog::Dog() : Animal(), brain(new Brain())

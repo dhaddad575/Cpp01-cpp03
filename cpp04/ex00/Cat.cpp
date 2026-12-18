@@ -1,4 +1,4 @@
-#include "cat.hpp"
+#include "Cat.hpp"
 #include <iostream>
 
 Cat::Cat() : Animal()

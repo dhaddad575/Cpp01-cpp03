@@ -1,4 +1,4 @@
-#include "animal.hpp"
+#include "Animal.hpp"
 #include <iostream>
 
 Animal::Animal() : type("Animal") 

@@ -1,6 +1,6 @@
-#include "animal.hpp"
-#include "dog.hpp"
-#include "cat.hpp"
+#include "Animal.hpp"
+#include "Dog.hpp"
+#include "Cat.hpp"
 #include "WrongAnimal.hpp"
 #include "WrongCat.hpp"
 #include "Brain.hpp"
@@ -8,9 +8,9 @@
 
 int main()
 {
-    Animal animal;
-    Animal* animalPtr = new Animal();
-    delete animalPtr;
+    Animal* animal;
+    animal = new Cat();
+    delete animal;
 
     return 0;
 }

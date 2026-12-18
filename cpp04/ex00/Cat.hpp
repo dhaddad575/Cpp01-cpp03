@@ -1,13 +1,9 @@
 #ifndef CAT_HPP
 #define CAT_HPP
 
-#include "animal.hpp"
-#include "Brain.hpp"
-
+#include "Animal.hpp"
 class Cat: public Animal
 {
-    private:
-        Brain* brain;
     public:
         Cat();
         Cat(const Cat& Other);
@@ -15,9 +11,6 @@ class Cat: public Animal
         virtual ~Cat();
 
         virtual void makeSound() const;
-
-        void setIdea(int index, std::string idea);
-        const std::string& getIdea(int index) const;
 };
 
 #endif
